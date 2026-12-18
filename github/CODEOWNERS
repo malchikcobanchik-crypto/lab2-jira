@@ -1,0 +1,12 @@
+# SAS-10: автоназначение ревьюеров
+# Формат: <путь> <владелец>
+
+# Владелец по умолчанию на весь репозиторий
+*                       @malchikcobanchik-crypto
+
+# Документация
+README.md               @Ilya88081
+*.md                    @Ilya88081
+
+# Конфиги GitHub (CI, CODEOWNERS и т. п.)
+.github/                @malchikcobanchik-crypto @Ilya88081
